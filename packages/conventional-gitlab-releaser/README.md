@@ -96,7 +96,7 @@ Version [11.11](https://about.gitlab.com/releases/2019/05/22/gitlab-11-11-releas
 
 Core features used:
 * [GitLab release page](http://docs.gitlab.com/ce/workflow/releases.html)
-* [API v4](https://docs.gitlab.com/ce/api/README.html)
+* [API v4](https://docs.gitlab.com/api/rest/)
 
 > This only applies to you if you're running your own instance of GitLab. GitLab.com is always the latest version of the GitLab application.
 
